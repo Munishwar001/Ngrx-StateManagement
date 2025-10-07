@@ -1,0 +1,67 @@
+/* Center everything on the page */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+}
+
+/* Container for counter and buttons */
+.counter-container {
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Counter value */
+h3 {
+  font-size: 3rem;
+  margin: 1rem 0;
+  color: #007bff;
+}
+
+/* Buttons container styling */
+.button-group {
+  margin-top: 1rem;
+}
+
+/* Buttons styling */
+button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  margin: 0 0.5rem;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Active effect when clicked */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Optional: Reset button different color */
+button:nth-of-type(3) {
+  background-color: #dc3545;
+}
+
+button:nth-of-type(3):hover {
+  background-color: #a71d2a;
+}
